@@ -1,0 +1,175 @@
+helm/helm
+https://github.com/helm/helm
+-
+language: Go
+stars: 30,644
+forked: 7,969
+stars today: 17
+
+fluxcd/flux2
+https://github.com/fluxcd/flux2
+-
+language: Go
+stars: 8,596
+forked: 843
+stars today: 5
+
+rancher/rancher
+https://github.com/rancher/rancher
+-
+language: Go
+stars: 26,131
+forked: 3,254
+stars today: 2
+
+goharbor/harbor
+https://github.com/goharbor/harbor
+-
+language: Go
+stars: 29,885
+forked: 5,468
+stars today: 22
+
+prometheus/prometheus
+https://github.com/prometheus/prometheus
+-
+language: Go
+stars: 68,307
+forked: 11,120
+stars today: 42
+
+grafana/loki
+https://github.com/grafana/loki
+-
+language: Go
+stars: 29,412
+forked: 4,244
+stars today: 28
+
+hashicorp/vault
+https://github.com/hashicorp/vault
+-
+language: Go
+stars: 36,618
+forked: 4,845
+stars today: 14
+
+avelino/awesome-go
+https://github.com/avelino/awesome-go
+-
+language: Go
+stars: 198,385
+forked: 13,914
+stars today: 407
+
+alibaba/open-code-review
+https://github.com/alibaba/open-code-review
+-
+language: Go
+stars: 58,828
+forked: 4,653
+stars today: 263
+
+go-gorm/gorm
+https://github.com/go-gorm/gorm
+-
+language: Go
+stars: 40,018
+forked: 4,260
+stars today: 7
+
+podman-container-tools/podman
+https://github.com/podman-container-tools/podman
+-
+language: Go
+stars: 33,482
+forked: 3,508
+stars today: 14
+
+containerd/containerd
+https://github.com/containerd/containerd
+-
+language: Go
+stars: 21,572
+forked: 4,262
+stars today: 8
+
+istio/istio
+https://github.com/istio/istio
+-
+language: Go
+stars: 38,570
+forked: 8,479
+stars today: 8
+
+kubernetes-sigs/kueue
+https://github.com/kubernetes-sigs/kueue
+-
+language: Go
+stars: 3,232
+forked: 969
+stars today: 7
+
+k3s-io/k3s
+https://github.com/k3s-io/k3s
+-
+language: Go
+stars: 34,720
+forked: 2,807
+stars today: 25
+
+mikefarah/yq
+https://github.com/mikefarah/yq
+-
+language: Go
+stars: 16,488
+forked: 1,808
+stars today: 16
+
+CarterPerez-dev/Cybersecurity-Projects
+https://github.com/CarterPerez-dev/Cybersecurity-Projects
+-
+language: Go
+stars: 9,909
+forked: 1,463
+stars today: 79
+
+golang/go
+https://github.com/golang/go
+-
+language: Go
+stars: 139,559
+forked: 20,111
+stars today: 39
+
+moby/moby
+https://github.com/moby/moby
+-
+language: Go
+stars: 72,382
+forked: 19,334
+stars today: 23
+
+GopeedLab/gopeed
+https://github.com/GopeedLab/gopeed
+-
+language: Go
+stars: 29,259
+forked: 1,923
+stars today: 155
+
+cockroachdb/cockroach
+https://github.com/cockroachdb/cockroach
+-
+language: Go
+stars: 32,670
+forked: 4,188
+stars today: 12
+
+grafana/grafana
+https://github.com/grafana/grafana
+-
+language: Go
+stars: 78,527
+forked: 15,098
+stars today: 20
