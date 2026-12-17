@@ -1,0 +1,183 @@
+aquasecurity/trivy
+https://github.com/aquasecurity/trivy
+-
+language: Go
+stars: 40,584
+forked: 1,073
+stars today: 48
+
+gofiber/fiber
+https://github.com/gofiber/fiber
+-
+language: Go
+stars: 40,774
+forked: 2,240
+stars today: 33
+
+grafana/grafana
+https://github.com/grafana/grafana
+-
+language: Go
+stars: 78,574
+forked: 15,091
+stars today: 19
+
+cockroachdb/cockroach
+https://github.com/cockroachdb/cockroach
+-
+language: Go
+stars: 32,674
+forked: 4,191
+stars today: 4
+
+moby/moby
+https://github.com/moby/moby
+-
+language: Go
+stars: 72,391
+forked: 19,278
+stars today: 8
+
+BaaRai/ARTEX
+https://github.com/BaaRai/ARTEX
+-
+language: Go
+stars: 44,337
+forked: 15,918
+stars today: 1,276
+
+sirupsen/logrus
+https://github.com/sirupsen/logrus
+-
+language: Go
+stars: 25,773
+forked: 2,388
+stars today: 0
+
+NdoleStudio/httpsms
+https://github.com/NdoleStudio/httpsms
+-
+language: Go
+stars: 7,332
+forked: 1,299
+stars today: 11
+
+docker/compose
+https://github.com/docker/compose
+-
+language: Go
+stars: 39,287
+forked: 6,010
+stars today: 37
+
+HelixDB/helix-foundry
+https://github.com/HelixDB/helix-foundry
+-
+language: Go
+stars: 2,702
+forked: 364
+stars today: 78
+
+misakano7545/workbuddy2api-panel
+https://github.com/misakano7545/workbuddy2api-panel
+-
+language: Go
+stars: 1,985
+forked: 484
+stars today: 40
+
+sundowndev/phoneinfoga
+https://github.com/sundowndev/phoneinfoga
+-
+language: Go
+stars: 18,970
+forked: 6,571
+stars today: 39
+
+yreidev/workbuddy2api-panel
+https://github.com/yreidev/workbuddy2api-panel
+-
+language: Go
+stars: 323
+forked: 75
+stars today: 5
+
+kyverno/kyverno
+https://github.com/kyverno/kyverno
+-
+language: Go
+stars: 8,458
+forked: 1,832
+stars today: 4
+
+go-gorm/gorm
+https://github.com/go-gorm/gorm
+-
+language: Go
+stars: 40,029
+forked: 4,259
+stars today: 5
+
+open-telemetry/opentelemetry-collector-contrib
+https://github.com/open-telemetry/opentelemetry-collector-contrib
+-
+language: Go
+stars: 5,107
+forked: 4,242
+stars today: 1
+
+gitleaks/gitleaks
+https://github.com/gitleaks/gitleaks
+-
+language: Go
+stars: 31,879
+forked: 2,486
+stars today: 31
+
+argoproj/argo-rollouts
+https://github.com/argoproj/argo-rollouts
+-
+language: Go
+stars: 3,655
+forked: 1,292
+stars today: 1
+
+rclone/rclone
+https://github.com/rclone/rclone
+-
+language: Go
+stars: 61,744
+forked: 5,871
+stars today: 29
+
+yetone/magpie
+https://github.com/yetone/magpie
+-
+language: Go
+stars: 49,646
+forked: 4,676
+stars today: 404
+
+open-telemetry/opentelemetry-collector
+https://github.com/open-telemetry/opentelemetry-collector
+-
+language: Go
+stars: 7,882
+forked: 2,421
+stars today: 5
+
+Wei-Shaw/sub2api
+https://github.com/Wei-Shaw/sub2api
+-
+language: Go
+stars: 47,628
+forked: 10,376
+stars today: 104
+
+grafana/gcx
+https://github.com/grafana/gcx
+-
+language: Go
+stars: 868
+forked: 83
+stars today: 1
