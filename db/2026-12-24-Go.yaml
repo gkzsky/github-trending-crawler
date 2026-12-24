@@ -1,0 +1,199 @@
+golang/go
+https://github.com/golang/go
+-
+language: Go
+stars: 138,446
+forked: 19,595
+stars today: 45
+
+gohugoio/hugo
+https://github.com/gohugoio/hugo
+-
+language: Go
+stars: 90,980
+forked: 8,495
+stars today: 14
+
+alibaba/open-code-review
+https://github.com/alibaba/open-code-review
+-
+language: Go
+stars: 60,538
+forked: 4,683
+stars today: 414
+
+evanw/esbuild
+https://github.com/evanw/esbuild
+-
+language: Go
+stars: 40,359
+forked: 1,448
+stars today: 4
+
+jaegertracing/jaeger
+https://github.com/jaegertracing/jaeger
+-
+language: Go
+stars: 23,582
+forked: 3,402
+stars today: 4
+
+charmbracelet/bubbletea
+https://github.com/charmbracelet/bubbletea
+-
+language: Go
+stars: 46,231
+forked: 1,452
+stars today: 16
+
+helm/helm
+https://github.com/helm/helm
+-
+language: Go
+stars: 30,829
+forked: 8,007
+stars today: 2
+
+goharbor/harbor
+https://github.com/goharbor/harbor
+-
+language: Go
+stars: 30,274
+forked: 5,528
+stars today: 4
+
+moby/moby
+https://github.com/moby/moby
+-
+language: Go
+stars: 72,470
+forked: 19,195
+stars today: 25
+
+grafana/grafana
+https://github.com/grafana/grafana
+-
+language: Go
+stars: 78,558
+forked: 15,117
+stars today: 27
+
+mikefarah/yq
+https://github.com/mikefarah/yq
+-
+language: Go
+stars: 16,519
+forked: 1,019
+stars today: 5
+
+etcd-io/etcd
+https://github.com/etcd-io/etcd
+-
+language: Go
+stars: 52,842
+forked: 10,706
+stars today: 14
+
+kubernetes/kubernetes
+https://github.com/kubernetes/kubernetes
+-
+language: Go
+stars: 127,794
+forked: 44,597
+stars today: 40
+
+go-gorm/gorm
+https://github.com/go-gorm/gorm
+-
+language: Go
+stars: 40,061
+forked: 4,275
+stars today: 3
+
+containerd/containerd
+https://github.com/containerd/containerd
+-
+language: Go
+stars: 21,656
+forked: 4,305
+stars today: 5
+
+go-gitea/gitea
+https://github.com/go-gitea/gitea
+-
+language: Go
+stars: 59,817
+forked: 7,571
+stars today: 23
+
+podman-container-tools/podman
+https://github.com/podman-container-tools/podman
+-
+language: Go
+stars: 33,598
+forked: 3,538
+stars today: 12
+
+spf13/cobra
+https://github.com/spf13/cobra
+-
+language: Go
+stars: 45,003
+forked: 3,357
+stars today: 6
+
+mudler/LocalAI
+https://github.com/mudler/LocalAI
+-
+language: Go
+stars: 51,113
+forked: 4,734
+stars today: 27
+
+cli/cli
+https://github.com/cli/cli
+-
+language: Go
+stars: 47,765
+forked: 9,487
+stars today: 28
+
+pingcap/tidb
+https://github.com/pingcap/tidb
+-
+language: Go
+stars: 40,887
+forked: 6,370
+stars today: 7
+
+HuskerMinion/techo5
+https://github.com/HuskerMinion/techo5
+-
+language: Go
+stars: 2,006
+forked: 242
+stars today: 44
+
+pulumi/pulumi
+https://github.com/pulumi/pulumi
+-
+language: Go
+stars: 26,058
+forked: 1,554
+stars today: 5
+
+istio/istio
+https://github.com/istio/istio
+-
+language: Go
+stars: 38,639
+forked: 8,523
+stars today: 4
+
+caddyserver/caddy
+https://github.com/caddyserver/caddy
+-
+language: Go
+stars: 80,419
+forked: 5,470
+stars today: 39
